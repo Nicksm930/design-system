@@ -1,0 +1,51 @@
+{
+  "brandColor": {
+    "primaryScale": [
+      "#e6f2ff",
+      "#b3d9ff",
+      "#80c1ff",
+      "#4da9ff",
+      "#1a91ff",
+      "#0066cc",
+      "#004c99",
+      "#003366",
+      "#001933",
+      "#000d1a"
+    ],
+    "neutralScale": [
+      "#ffffff",
+      "#f8f9fa",
+      "#e9ecef",
+      "#dee2e6",
+      "#adb5bd",
+      "#6c757d",
+      "#495057",
+      "#343a40",
+      "#212529",
+      "#000000"
+    ]
+  },
+  "typography": {
+    "fontFamily": "Cairo, sans-serif",
+    "headings": {
+      "fontFamily": "Cairo, sans-serif",
+      "weights": { "h1": 700, "h2": 600, "h3": 600 },
+      "sizes": { "h1": "2.5rem", "h2": "2rem", "h3": "1.75rem" },
+      "lineHeight": { "h1": "3rem", "h2": "2.5rem", "h3": "2.25rem" }
+    }
+  },
+  "radius": {
+    "xs": "0.25rem",
+    "sm": "0.5rem",
+    "md": "0.75rem",
+    "lg": "1rem",
+    "xl": "1.5rem"
+  },
+  "spacing": {
+    "xs": "0.5rem",
+    "sm": "0.75rem",
+    "md": "1rem",
+    "lg": "1.25rem",
+    "xl": "2rem"
+  }
+}
